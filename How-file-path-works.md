@@ -1,3 +1,8 @@
+## ResourcesPath & IsAbsolutePath
+
+_ResourcePath _is the link where the application will fetch the location files. By default, the _ResourcePath _look by default to the **bin folder**.
+If you don't want to be dependant to the **bin folder**, you need to set _IsAbsolutePath_ to true.
+
 ## Search patterns when UseBaseName = true
 
 If UseBaseName is set to true, it will be searched for lingualization files by the following order - skipping the options below if any option before matches.
